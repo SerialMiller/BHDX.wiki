@@ -1,0 +1,3 @@
+Creating BHDX wiki page...
+
+The intent for this project is to provide an OOTB (out-of-the-box) solution for applying certain machine learning methods to clinical data.
